@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>miniBLAH 2026 - Biomedical Hackathon</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #1a365d 0%, #2c5282 50%, #3182ce 100%);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .hero .tagline {
+            font-size: 1.4rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .hero .date-location {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+        }
+
+        .hero .date-location span {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: #48bb78;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #38a169;
+        }
+
+        section {
+            padding: 80px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #1a365d;
+            text-align: center;
+        }
+
+        .about-content {
+            font-size: 1.1rem;
+            text-align: center;
+            color: #4a5568;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .info-card {
+            background: #f7fafc;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .info-card h3 {
+            color: #2c5282;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .info-card p {
+            color: #4a5568;
+        }
+
+        .register-section {
+            background: #edf2f7;
+            text-align: center;
+        }
+
+        .register-section p {
+            font-size: 1.1rem;
+            color: #4a5568;
+            margin-bottom: 30px;
+        }
+
+        footer {
+            background: #1a365d;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        footer a {
+            color: #90cdf4;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero .date-location span {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <h1>miniBLAH 2026</h1>
+        <p class="tagline">Biomedical Language &amp; AI Hackathon</p>
+        <div class="date-location">
+            <span>February 2-6, 2026</span>
+            <span>|</span>
+            <span>Kashiwa, Japan</span>
+        </div>
+        <a href="#register" class="btn">Register Now</a>
+    </header>
+
+    <section id="about">
+        <h2>About miniBLAH</h2>
+        <p class="about-content">
+            miniBLAH is a focused hackathon bringing together researchers, developers, and enthusiasts
+            to tackle challenges in biomedical natural language processing and AI. Join us for 5 days
+            of collaboration, innovation, and building tools that can make a difference in healthcare
+            and life sciences.
+        </p>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>When</h3>
+                <p>February 2-6, 2026<br>5 days of hacking</p>
+            </div>
+            <div class="info-card">
+                <h3>Where</h3>
+                <p>Kashiwa, Japan<br>Venue details coming soon</p>
+            </div>
+            <div class="info-card">
+                <h3>What</h3>
+                <p>Biomedical NLP &amp; AI<br>Text mining, LLMs, and more</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="register" class="register-section">
+        <h2>Registration</h2>
+        <p>Registration opens soon. Stay tuned for updates!</p>
+        <a href="#" class="btn">Coming Soon</a>
+    </section>
+
+    <footer>
+        <p>miniBLAH 2026 | <a href="mailto:contact@example.com">Contact Us</a></p>
+    </footer>
+</body>
+</html>
